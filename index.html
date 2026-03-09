@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Wrisni Naila Husna</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,700;1,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.263.1/umd/lucide.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Custom cursor: diamond crosshair -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor" id="cursor">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+        <rect x="12" y="2" width="8" height="8" rx="1" transform="rotate(45 12 2)" fill="none" stroke="#c8f060" stroke-width="1.5"/>
+        <line x1="12" y1="0" x2="12" y2="7" stroke="#c8f060" stroke-width="1"/>
+        <line x1="12" y1="17" x2="12" y2="24" stroke="#c8f060" stroke-width="1"/>
+        <line x1="0" y1="12" x2="7" y2="12" stroke="#c8f060" stroke-width="1"/>
+        <line x1="17" y1="12" x2="24" y2="12" stroke="#c8f060" stroke-width="1"/>
+    </svg>
+</div>
+
+<nav id="navbar">
+    <div class="nav-logo"><img src="./assets/IMG-20251125-WA0002.JPG" alt="Wrisni Naila" style="width:32px;height:32px;border-radius:50%;object-fit:cover;"></div>
+    <ul class="nav-links">
+        <li><a href="#home">Beranda</a></li>
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#skills">Keahlian</a></li>
+        <li><a href="#projects">Proyek</a></li>
+        <li><a href="#contact">Kontak</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+    <div class="hero-orb orb1"></div>
+    <div class="hero-orb orb2"></div>
+    <div class="hero-grid">
+        <div class="hero-content">
+            <div class="hero-tag"><span class="dot"></span> Available for work</div>
+            <h1 class="hero-title">
+                <span class="line"><span class="word d1">Halo, Saya</span></span>
+                <span class="line"><span class="word d2 accent-text">Wrisni Naila</span></span>
+            </h1>
+            <p class="hero-sub">Full Stack Developer & UI/UX Designer — passionate dalam menciptakan aplikasi web modern dan user-friendly.</p>
+            <div class="hero-btns">
+                <a href="#contact" class="btn btn-primary"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg> Hubungi Saya</a>
+                <a href="#projects" class="btn btn-outline"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg> Lihat Portfolio</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="profile-ring">
+                <div class="profile-inner"><img src="./assets/IMG-20251125-WA0002.JPG" alt="Wrisni Naila" style="width:100%;height:100%;border-radius:50%;object-fit:cover;"></div>
+            </div>
+            <div class="hero-card c1">
+                <div class="num">5</div>
+                <div style="color:var(--muted);font-size:.8rem;margin-top:.1rem">Proyek Selesai</div>
+            </div>
+            <div class="hero-card c2">
+                <div class="num">1+</div>
+                <div style="color:var(--muted);font-size:.8rem;margin-top:.1rem">Tahun pengalaman</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-label">Tentang</span>
+            <h2 class="section-title">Siapa <em>Saya</em></h2>
+        </div>
+        <div class="about-grid">
+            <div class="about-text reveal">
+                <p>Saya adalah seorang Full Stack Developer dengan keahlian dalam pengembangan web. Saya memiliki passion yang besar dalam teknologi dan selalu bersemangat untuk mempelajari hal-hal baru.</p>
+                <p>Saya telah mengerjakan berbagai proyek mulai dari website, hingga aplikasi web. Kode yang baik adalah kode yang clean, maintainable, dan efficient.</p>
+                <div class="about-contacts">
+                    <div class="about-contact-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c8f060" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><span>wrisnihusna@gmail.com</span></div>
+                    <div class="about-contact-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c8f060" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.59 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>+62 878-3123-5775</span></div>
+                    <div class="about-contact-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c8f060" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Malang, Indonesia</span></div>
+                </div>
+            </div>
+            <div class="stats-grid reveal">
+                <div class="stat-card"><div class="stat-number" data-target="5">5</div><div class="stat-label">Proyek Selesai</div></div>
+                <div class="stat-card"><div class="stat-number" data-target="1">0</div><div class="stat-label">Tahun Pengalaman</div></div>
+                <div class="stat-card"><div class="stat-number" data-target="10">0</div><div class="stat-label">Teknologi Dikuasai</div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-label">Keahlian</span>
+            <h2 class="section-title">Tech <em>Stack</em></h2>
+        </div>
+        <div class="reveal">
+            <div class="skills-cat-title">Frontend Development</div>
+            <div class="skills-grid">
+                <div class="skill-card" data-progress="95"><div class="skill-top"><span class="skill-name"><svg width="15" height="15" viewBox="0 0 24 24" fill="#e34f26" style="margin-right:.5rem;vertical-align:middle"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></svg>HTML5</span><span class="skill-pct">95%</span></div><div class="skill-bar"><div class="skill-fill"></div></div></div>
+                <div class="skill-card" data-progress="90"><div class="skill-top"><span class="skill-name"><svg width="15" height="15" viewBox="0 0 24 24" fill="#1572b6" style="margin-right:.5rem;vertical-align:middle"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z"/></svg>CSS3</span><span class="skill-pct">90%</span></div><div class="skill-bar"><div class="skill-fill"></div></div></div>
+                <div class="skill-card" data-progress="50"><div class="skill-top"><span class="skill-name"><svg width="15" height="15" viewBox="0 0 24 24" fill="#f7df1e" style="margin-right:.5rem;vertical-align:middle"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></svg>JavaScript</span><span class="skill-pct">50%</span></div><div class="skill-bar"><div class="skill-fill"></div></div></div>
+                <div class="skill-card" data-progress="70"><div class="skill-top"><span class="skill-name"><svg width="15" height="15" viewBox="0 0 24 24" fill="#61dafb" style="margin-right:.5rem;vertical-align:middle"><circle cx="12" cy="11.245" r="1.785"/><path d="M7.002 14.794l-.395-.101c-2.934-.741-4.617-2.001-4.617-3.452 0-1.452 1.684-2.711 4.617-3.452l.395-.1.111.391a19.507 19.507 0 0 0 1.136 2.983l.085.178-.085.178c-.448.941-.827 1.94-1.136 2.985l-.111.39zm-.577-5.946c-2.229.628-3.598 1.586-3.598 2.494 0 .906 1.369 1.865 3.598 2.494a21.965 21.965 0 0 1 1.023-2.494 21.965 21.965 0 0 1-1.023-2.494zM16.993 14.794l-.112-.391a19.524 19.524 0 0 0-1.136-2.985l-.085-.178.085-.178c.447-.94.826-1.939 1.136-2.983l.112-.391.395.1c2.934.741 4.617 2 4.617 3.452 0 1.452-1.683 2.711-4.617 3.452l-.395.102zm.493-5.387a21.965 21.965 0 0 1-1.023 2.494c.667.786 1.668 1.71 1.668 2.494 0-.906-1.369-1.865-3.598-2.494l.023-.022c.448-.94.827-1.937 1.137-2.983l.023-.078 1.793.589zM12 19.469c-.757 0-1.502-.07-2.21-.21l-.388-.076.143-.373c.313-.815.67-1.62 1.064-2.405l.168-.33.168.33c.393.784.75 1.59 1.063 2.405l.144.373-.389.076A11.347 11.347 0 0 1 12 19.469zm0-3.789c-.302.6-.58 1.212-.835 1.83.271.032.547.049.835.049s.564-.017.835-.048a18.3 18.3 0 0 0-.835-1.831zM12 6.999c-.288 0-.564.017-.835.048.255.618.533 1.23.835 1.83.302-.6.58-1.212.835-1.83-.271-.031-.547-.048-.835-.048z"/></svg>React</span><span class="skill-pct">70%</span></div><div class="skill-bar"><div class="skill-fill"></div></div></div>
+                <div class="skill-card" data-progress="70"><div class="skill-top"><span class="skill-name"><svg width="15" height="15" viewBox="0 0 24 24" fill="#fff" style="margin-right:.5rem;vertical-align:middle"><path d="M11.572 0c-.176 0-.31.001-.358.007a19.76 19.76 0 0 1-.364.033C7.443.346 4.25 2.185 2.228 5.012a11.875 11.875 0 0 0-2.119 5.243c-.096.659-.108.854-.108 1.747s.012 1.089.108 1.748c.652 4.506 3.86 8.292 8.209 9.695.779.25 1.6.422 2.534.525.363.04 1.935.04 2.299 0 1.611-.178 2.977-.577 4.323-1.264.207-.106.247-.134.219-.158-.02-.013-.9-1.193-1.955-2.62l-1.919-2.592-2.404-3.558a338.739 338.739 0 0 0-2.422-3.556c-.009-.002-.018 1.579-.023 3.51-.007 3.38-.01 3.515-.052 3.595a.426.426 0 0 1-.206.214c-.075.037-.14.044-.495.044H7.81l-.108-.068a.438.438 0 0 1-.157-.171l-.05-.106.006-4.703.007-4.705.072-.092a.645.645 0 0 1 .174-.143c.096-.047.134-.052.54-.052.479 0 .558.019.683.155a466.83 466.83 0 0 1 2.895 4.361c1.558 2.362 3.687 5.587 4.734 7.171l1.9 2.878.096-.063a12.317 12.317 0 0 0 2.466-2.163 11.944 11.944 0 0 0 2.824-6.134c.096-.66.108-.854.108-1.748 0-.893-.012-1.088-.108-1.747-.652-4.506-3.859-8.292-8.208-9.695a12.597 12.597 0 0 0-2.499-.523A33.119 33.119 0 0 0 11.573 0zm4.069 7.217c.347 0 .408.005.486.047a.473.473 0 0 1 .237.277c.018.06.023 1.365.018 4.304l-.006 4.218-.744-1.14-.746-1.14v-3.066c0-1.982.01-3.097.023-3.15a.478.478 0 0 1 .233-.296c.096-.05.13-.054.5-.054z"/></svg>Next.js</span><span class="skill-pct">70%</span></div><div class="skill-bar"><div class="skill-fill"></div></div></div>
+                <div class="skill-card" data-progress="75"><div class="skill-top"><span class="skill-name"><svg width="15" height="15" viewBox="0 0 24 24" fill="#54c5f8" style="margin-right:.5rem;vertical-align:middle"><path d="M14.314 0L2.3 12 6 15.7 21.684.013h-7.37zm.159 12.494L8.177 18.79l3.701 3.701 3.465-3.465-1.07-6.532zM0 24h24L12 12 0 24z"/></svg>Dart / Flutter</span><span class="skill-pct">75%</span></div><div class="skill-bar"><div class="skill-fill"></div></div></div>
+            </div>
+        </div>
+        <div class="reveal">
+            <div class="skills-cat-title">Backend Development</div>
+            <div class="skills-grid">
+                <div class="skill-card" data-progress="80"><div class="skill-top"><span class="skill-name"><svg width="15" height="15" viewBox="0 0 24 24" fill="#FF2D20" style="margin-right:.5rem;vertical-align:middle"><path d="M23.642 5.43a.364.364 0 0 1 .014.1v5.149c0 .135-.073.26-.189.326l-4.323 2.49v4.934a.378.378 0 0 1-.188.326L9.93 23.949a.316.316 0 0 1-.066.027.347.347 0 0 1-.091.023.346.346 0 0 1-.09-.023.316.316 0 0 1-.066-.027L.707 18.755a.378.378 0 0 1-.189-.326V3.245a.38.38 0 0 1 .015-.1.345.345 0 0 1 .029-.07.303.303 0 0 1 .009-.016.379.379 0 0 1 .088-.098l.012-.012 4.34-2.501a.38.38 0 0 1 .378 0l4.34 2.5.012.013a.37.37 0 0 1 .088.097c.004.005.006.011.01.016.013.022.022.045.028.07.006.033.01.066.01.1v9.638l3.762-2.17V5.527a.379.379 0 0 1 .015-.099.354.354 0 0 1 .029-.071c.003-.005.006-.011.009-.016a.376.376 0 0 1 .088-.097l.012-.013 4.34-2.5a.38.38 0 0 1 .378 0l4.34 2.5.011.013a.368.368 0 0 1 .088.097c.004.005.006.011.01.016.013.021.022.044.028.068zm-.756 5.014V6.833l-1.58.91-2.182 1.257v3.612zm-4.512 7.752v-3.615l-2.148 1.233-6.125 3.51v3.648zM1.273 4.06v14.688l8.285 4.772v-3.648l-4.322-2.487-.012-.01-.011-.009a.367.367 0 0 1-.088-.095l-.010-.016a.35.35 0 0 1-.03-.068.38.38 0 0 1-.014-.1V7.764zm3.964-3.424l-3.76 2.165 3.76 2.166 3.761-2.166zm4.512 11.172l2.182-1.257 1.58-.91-3.762-2.166-3.762 2.166zm11.228-3.38l-3.762-2.165-3.76 2.165 3.76 2.166zM9.93 9.386L5.417 6.833v4.608L9.93 13.77v-4.384zm9.208 2.612v-4.608l-4.513 2.553v4.384zM5.05 2.832L1.289 4.997l3.762 2.166 3.761-2.166z"/></svg>Laravel</span><span class="skill-pct">80%</span></div><div class="skill-bar"><div class="skill-fill"></div></div></div>
+                <div class="skill-card" data-progress="84"><div class="skill-top"><span class="skill-name"><svg width="15" height="15" viewBox="0 0 24 24" fill="#DD4814" style="margin-right:.5rem;vertical-align:middle"><path d="M11.998 0C5.366 0 0 5.367 0 12c0 6.634 5.366 12 11.998 12C18.633 24 24 18.634 24 12c0-6.633-5.367-12-12.002-12zM9.023 16.8L4.726 12 9.023 7.2l1.71 1.574L7.143 12l3.59 3.226zm5.954 0l-1.71-1.574L16.857 12l-3.59-3.226L14.977 7.2 19.274 12z"/></svg>CodeIgniter</span><span class="skill-pct">80%</span></div><div class="skill-bar"><div class="skill-fill"></div></div></div>
+                <div class="skill-card" data-progress="85"><div class="skill-top"><span class="skill-name"><svg width="15" height="15" viewBox="0 0 24 24" fill="#777bb4" style="margin-right:.5rem;vertical-align:middle"><path d="M7.579 0C3.392 0 0 3.408 0 7.574c0 4.197 3.412 7.583 7.579 7.583 4.169 0 7.58-3.386 7.58-7.583C15.16 3.408 11.75 0 7.58 0zM7.5 3.17c2.39 0 4.325 1.933 4.325 4.32A4.322 4.322 0 0 1 7.5 11.812a4.321 4.321 0 0 1-4.323-4.32A4.32 4.32 0 0 1 7.5 3.17zm-.5 1.23c-1.545 0-2.797 1.254-2.797 2.8s1.252 2.802 2.797 2.802c1.546 0 2.8-1.256 2.8-2.802S8.543 4.4 7 4.4zM24 7.574A7.59 7.59 0 0 0 16.42 0c-4.17 0-7.58 3.408-7.58 7.574a7.591 7.591 0 0 0 7.58 7.583A7.589 7.589 0 0 0 24 7.574zm-7.5-4.404a4.32 4.32 0 0 1 4.323 4.32 4.322 4.322 0 0 1-4.323 4.322A4.323 4.323 0 0 1 12.177 7.49a4.322 4.322 0 0 1 4.323-4.32z"/></svg>PHP</span><span class="skill-pct">85%</span></div><div class="skill-bar"><div class="skill-fill"></div></div></div>
+                <div class="skill-card" data-progress="80"><div class="skill-top"><span class="skill-name"><svg width="15" height="15" viewBox="0 0 24 24" fill="#4479a1" style="margin-right:.5rem;vertical-align:middle"><path d="M16.405 5.501c-.115 0-.193.014-.274.033v.013h.014c.054.104.146.18.214.274.054.108.1.217.154.314v.014c.09-.06.154-.147.154-.274-.014-.033-.014-.072-.033-.094-.04-.054-.1-.086-.233-.08zm-10.36.064v.012c.14.015.284.056.404.14.035.022.04.033.04.066-.013-.012 0-.012-.013 0l-.014.012a.354.354 0 0 1-.12-.066l-.12-.074c-.047-.02-.1-.02-.12-.02-.013 0-.026 0-.04.02l.013-.01a.27.27 0 0 0-.067.02c-.014.01-.028.02-.042.02v.013l.054.013.053.014c-.014.013-.027.026-.04.04a.16.16 0 0 1-.054.013c-.067 0-.134-.014-.2-.04l-.014-.014-.013-.02c0-.013-.013-.026-.013-.053 0-.014 0-.027.013-.04.014-.014.027-.027.054-.04.028-.014.054-.028.08-.04l.081-.014c.054-.014.108-.027.162-.04l.08-.014.04-.014c.013 0 .027-.013.04-.013h.04c.04 0 .067.013.094.04.04.027.054.067.054.107-.014.027-.014.054-.014.08v.014zm8.32-1.41l-.014-.014c-.04-.027-.094-.053-.147-.08-.054-.027-.094-.054-.134-.08-.027-.013-.054-.013-.08-.013-.04 0-.054 0-.081.013l-.013.014a.19.19 0 0 0-.08.013l-.027.027-.028.027c-.013.013-.013.027-.013.054 0 .04.013.067.04.094.027.028.054.04.08.04h.028c.013 0 .027-.013.04-.013.027-.014.053-.027.08-.04l.054-.04a.6.6 0 0 1 .067-.054.163.163 0 0 1 .08-.027c.027 0 .04 0 .054-.013l.013-.013v-.014c0-.013 0-.027-.013-.04l-.008-.001zm2.25 4.218c.02.08.04.16.04.228 0 .04 0 .067-.013.094-.014.028-.028.054-.054.067a.21.21 0 0 1-.12.04c-.04 0-.08-.013-.107-.027-.04-.027-.067-.053-.08-.094l-.028-.107c0-.027-.013-.054-.013-.094 0-.026 0-.053.013-.08l.014-.027c.014-.013.014-.027.027-.04a.17.17 0 0 1 .054-.053c.027-.014.054-.027.08-.027h.028c.026 0 .053.013.08.027.026.013.053.04.067.067.013.04.013.068.013.108zM12 0C5.373 0 0 5.372 0 12 0 18.627 5.373 24 12 24c6.628 0 12-5.373 12-12 0-6.628-5.372-12-12-12zm-.386 13.663c-.013 0-.04.013-.054.013H8.12c-.026 0-.054 0-.08-.013-.027-.013-.04-.04-.054-.067-.013-.04-.026-.067-.026-.107l.013-.054V9.688c0-.054.013-.108.053-.134.027-.04.08-.054.134-.054h.08c.014 0 .04 0 .054.013l.026.027c.014.013.028.027.028.054v3.25h3.02v.065c0 .08-.014.174-.053.16l-.001.001c-.041.027-.082.04-.12.04-.027 0-.04 0-.054-.013l-.013-.014-.013-.014-.014-.014c-.013-.014-.013-.027-.013-.04v-.014zm3.705 1.368c-.334.2-.72.3-1.147.3-.454 0-.855-.108-1.2-.32-.347-.214-.614-.52-.8-.907-.188-.387-.28-.84-.28-1.334 0-.494.106-.947.32-1.334.213-.387.5-.68.855-.867.36-.188.76-.28 1.2-.28.4 0 .76.08 1.08.24.32.16.574.387.76.68.188.294.28.628.28 1.014-.013.027-.04.054-.067.08l-.026.027c-.014.013-.027.013-.054.013h-2.72c0 .32.04.6.134.84.093.24.24.427.44.56.2.133.44.2.72.2.213 0 .413-.04.594-.107.18-.067.32-.147.4-.227l.054-.054c.027-.027.053-.04.08-.04.027 0 .054.013.08.04.027.028.04.054.04.094v.04c-.013.04-.04.08-.053.12l-.054.054c-.12.12-.267.227-.44.32v.001zm-.667-2.401c.04-.027.054-.053.054-.094-.013-.294-.107-.534-.28-.72-.174-.187-.387-.28-.653-.28-.24 0-.454.067-.627.2a1.08 1.08 0 0 0-.374.534c-.04.133-.054.267-.067.36h1.947z"/></svg>MySQL</span><span class="skill-pct">80%</span></div><div class="skill-bar"><div class="skill-fill"></div></div></div>
+                <div class="skill-card" data-progress="50"><div class="skill-top"><span class="skill-name"><svg width="15" height="15" viewBox="0 0 24 24" fill="#3ecf8e" style="margin-right:.5rem;vertical-align:middle"><path d="M21.362 9.354H12V.396a.396.396 0 0 0-.716-.233L2.203 12.424l-.1.131a3.98 3.98 0 0 0-.74 2.274c0 2.21 1.792 4.003 4.003 4.003h4.956v4.957a.396.396 0 0 0 .716.234l9.082-12.262.1-.131a3.983 3.983 0 0 0 .74-2.275c0-2.21-1.792-4.003-4.003-4.003z"/></svg>Supabase</span><span class="skill-pct">50%</span></div><div class="skill-bar"><div class="skill-fill"></div></div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="projects">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-label">Portfolio</span>
+            <h2 class="section-title">Proyek <em>Terbaik</em></h2>
+        </div>
+        <div class="filter-row reveal">
+            <button class="filter-btn active" data-filter="all">Semua</button>
+            <button class="filter-btn" data-filter="web">Web App</button>
+            <button class="filter-btn" data-filter="mobile">Mobile</button>
+            <button class="filter-btn" data-filter="design">UI/UX</button>
+        </div>
+        <div class="projects-grid" id="projectsGrid">
+            <div class="project-card reveal" data-category="web">
+                <div class="project-thumb">
+                    <svg class="thumb-icon" width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                    <div class="project-overlay"><a href="https://github.com/Naila33/Web-smp-10-malang" class="project-link-btn" target="_blank"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a></div>
+                </div>
+                <div class="project-body"><h3 class="project-title">Web SMPN 10 Malang</h3><p class="project-desc">Website resmi SMPN 10 Malang menampilkan informasi sekolah, program studi, dan berita terbaru.</p><div class="tech-tags"><span class="tech-tag">HTML</span><span class="tech-tag">PHP</span><span class="tech-tag">MySQL</span></div></div>
+            </div>
+            <div class="project-card reveal" data-category="mobile">
+                <div class="project-thumb">
+                    <svg class="thumb-icon" width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                    <div class="project-overlay"><a href="https://github.com/Naila33/App-ujian-Tenova-" class="project-link-btn" target="_blank"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a></div>
+                </div>
+                <div class="project-body"><h3 class="project-title">App Ujian Sekolah</h3><p class="project-desc">Aplikasi mobile untuk manajemen ujian sekolah dengan fitur kolaborasi tim yang lengkap.</p><div class="tech-tags"><span class="tech-tag">Flutter</span></div></div>
+            </div>
+            <div class="project-card reveal" data-category="design">
+                <div class="project-thumb">
+                    <svg class="thumb-icon" width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r="0.5"/><circle cx="17.5" cy="10.5" r="0.5"/><circle cx="8.5" cy="7.5" r="0.5"/><circle cx="6.5" cy="12.5" r="0.5"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+                    <div class="project-overlay"><a href="https://www.figma.com/design/N4CGqpqIvsCUoDoTj8Wup5/Untitled?node-id=0-1&t=joPa7uFzaJ3M1FQn-1" class="project-link-btn" target="_blank"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a></div>
+                </div>
+                <div class="project-body"><h3 class="project-title">Portofolio App JCO</h3><p class="project-desc">Desain UI/UX untuk aplikasi mobile JCO dengan fokus pada user experience dan modern aesthetic.</p><div class="tech-tags"><span class="tech-tag">Figma</span></div></div>
+            </div>
+            <div class="project-card reveal" data-category="mobile">
+                <div class="project-thumb">
+                    <svg class="thumb-icon" width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+                    <div class="project-overlay"><a href="https://github.com/Naila33/App-jco" class="project-link-btn" target="_blank"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a></div>
+                </div>
+                <div class="project-body"><h3 class="project-title">App Portfolio JCO</h3><p class="project-desc">Aplikasi mobile JCO dengan fitur pemesanan, tracking, dan monitoring progress berbasis Flutter.</p><div class="tech-tags"><span class="tech-tag">Flutter</span><span class="tech-tag">Supabase</span></div></div>
+            </div>
+            <div class="project-card reveal" data-category="web">
+                <div class="project-thumb">
+                    <svg class="thumb-icon" width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                    <div class="project-overlay"><a href="https://github.com/Naila33/Inventaris-barang-" class="project-link-btn" target="_blank"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a></div>
+                </div>
+                <div class="project-body"><h3 class="project-title">Web Inventaris Barang</h3><p class="project-desc">Sistem manajemen inventaris lengkap dengan laporan dan pelacakan stok real-time.</p><div class="tech-tags"><span class="tech-tag">CodeIgniter</span><span class="tech-tag">PHP</span><span class="tech-tag">MySQL</span></div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <div class="container">
+        <div class="section-header reveal">
+            <span class="section-label">Kontak</span>
+            <h2 class="section-title">Mari <em>Hubungi Saya</em></h2>
+        </div>
+        <div class="contact-only reveal">
+            <p class="contact-lead">Saya selalu terbuka untuk diskusi tentang proyek baru, ide kreatif, atau peluang kolaborasi. Jangan ragu untuk menghubungi saya!</p>
+            <div class="contact-cards">
+                <a href="mailto:wrisnihusna@gmail.com" class="contact-card">
+                    <div class="contact-card-icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    </div>
+                    <div>
+                        <div class="contact-card-label">Email</div>
+                        <div class="contact-card-value">wrisnihusna@gmail.com</div>
+                    </div>
+                    <svg class="contact-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </a>
+                <a href="tel:+628783123775" class="contact-card">
+                    <div class="contact-card-icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.59 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    </div>
+                    <div>
+                        <div class="contact-card-label">WhatsApp / Telepon</div>
+                        <div class="contact-card-value">+62 878-3123-5775</div>
+                    </div>
+                    <svg class="contact-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </a>
+                <div class="contact-card no-link">
+                    <div class="contact-card-icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    </div>
+                    <div>
+                        <div class="contact-card-label">Lokasi</div>
+                        <div class="contact-card-value">Malang, Jawa Timur — Indonesia</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2024 Wrisni Naila Husna. All rights reserved.</p>
+    <div class="footer-social">
+        <a href="#" title="GitHub"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+        <a href="#" title="Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        <a href="#" title="LinkedIn"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+        <a href="#" title="Twitter / X"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+    </div>
+</footer>
+
+<button id="backToTop"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg></button>
+
+<script src="script.js"></script>
+</body>
+</html>
